@@ -22,8 +22,8 @@
         }
     
     header {
-            background-image: url(data/image_head.jpg);
-            background-color: #2224;
+            
+            background-color: #222;
             color: white;
             padding: 3rem 2rem;
         }
@@ -280,6 +280,7 @@
         transform: translateY(0);
       }
     }
+
 
 
 
