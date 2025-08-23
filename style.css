@@ -38,7 +38,7 @@
     
     .conteiner {
             animation: fadeInUp 1s ease-in-out;
-            width: 600px;
+            width: 900px;
             margin: 0 auto;
         }
 
@@ -280,6 +280,7 @@
         transform: translateY(0);
       }
     }
+
 
 
 
